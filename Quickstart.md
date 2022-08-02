@@ -172,7 +172,7 @@ Let's break these lines down part by part.
 
 `new FilePath`: this creates a file path to the interaction text file. This is used to prevent Rift from writing the words `interactions/GameStart.txt` onto the screen. Instead, Rift will look for the contents of the `FilePath`.
 
-`"interactions/GameStart.txt": this is the relative path to the interaction content.
+`"interactions/GameStart.txt"`: this is the relative path to the interaction content.
 
 These parts repeat on the second line, but `GameStop` replaces `GameStart`.
 
