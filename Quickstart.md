@@ -203,4 +203,4 @@ If that worked, congratulations! You made your first project with Rift!
 
 If it didn't go back and check that all of your code is exactly the same as the guide shows. If it still doesn't work, email `ContactREMCodes@gmail.com` to ask about an error message.
 
-***PLEASE NOTE: Visual Studio compiles the debugs to a different directory than the root project folder. To overcome this, right-click `config.json`, `GameStart.txt`, and `GameStop.txt` and click `Properties` then change `Copy to output directory` to `Copy always`. Alternatively, you can copy the files to the output directory yourself.***
+***PLEASE NOTE: Visual Studio compiles the program to a different directory than the root project folder, so the files you created might not be found by Rift. To overcome this, right-click `config.json` and click `Properties` then change `Copy to output directory` to `Copy always`. Do the same with `GameStart.txt` and `GameStop.txt`. Alternatively, you can copy the files to the output directory yourself.***
