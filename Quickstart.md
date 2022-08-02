@@ -36,7 +36,7 @@ For projects that support [PackageReference](https://docs.microsoft.com/en-us/nu
 ### Other methods
 To use methods not supported by NuGet, visit [Rift's NuGet page](https://www.nuget.org/packages/Rift)
 
-## Hello ~~World~~ Rift
+## Hello Rift
 In this section, you will create your first `Hello World` style program using Rift. 
 
 First, you need to create your configuration file. Make a file called `config.json` and put it in your root project directory.
