@@ -84,7 +84,7 @@ public class Program {
 
 Inside of your `Main` method, you need to add a few lines.
 
-First, add the `RiftEngine` import statement to your file, so that you can access the Rift features.
+First, add the `RiftEngine` import statement at the top of your file, so that you can access the Rift features.
 
 *Importing RiftEngine*
 ```cs
@@ -153,7 +153,7 @@ Great!
 
 Now let's add the interactions to the game class.
 
-Inside of the overrided `Start` function, add the following lines.
+Inside of the overrided `Init` function, add the following lines.
 
 *Adding the `Interactions`*
 ```cs
@@ -175,6 +175,22 @@ Let's break these lines down part by part.
 `"interactions/GameStart.txt": this is the relative path to the interaction content.
 
 These parts repeat on the second line, but `GameStop` replaces `GameStart`.
+
+Now, let's tell the engine to use your `MyGame` class as the game to run.
+
+*Configuring `Engine.gameReference`*
+```cs
+Engine.gameReference = new MyGame(config);
+```
+
+Finally, we need to tell the engine to `Initialize`, `Start`, then `Stop` the game.
+
+*Last steps*
+```cs
+Engine.Init();
+Engine.Start();
+Engine.Stop();
+```
 
 That's it! Go ahead and run your program, and you should see
 ```
