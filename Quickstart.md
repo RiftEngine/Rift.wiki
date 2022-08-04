@@ -93,10 +93,18 @@ using Rift.RiftEngine.Core;
 
 Now, create an instance of the `Config` class. This will store your configuration data.
 
+### If you're using 0.0.1.1 or below
 *Referencing your configuration*
 ```cs
 Config config = GameConfigManager.ReadGameConfiguration("config.json");
 ```
+
+### If you're using 0.0.1.2-alpha or above
+*Referencing your configuration*
+```cs
+Config config = GameConfigManager.ReadGameConfiguration("config.json");
+```
+
 **Note: if you put your `config.json` file in a different directory, you need to change the path string accordingly.**
 
 Next, you need to create your `Game` class. Rift is designed so that you can use multiple configurations for different games within the same project.
