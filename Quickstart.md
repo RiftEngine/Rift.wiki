@@ -11,7 +11,7 @@ Rift has a relatively simple frontend, so the learning curve of its most basic f
 
 2) Once the Package Manager Console opens, run this command:
 ```
-PM> Install-Package Rift -Version 0.0.3
+PM> Install-Package Rift -Version 0.0.1.3
 ```
 
 ### Using the .NET CLI
@@ -24,13 +24,13 @@ If it gives an error, [install dotnet](https://dotnet.microsoft.com/en-us/downlo
 
 2) Install the package
 ```
-> dotnet add package Rift --version 0.0.3
+> dotnet add package Rift --version 0.0.1.3
 ```
 
 ### Using PackageReference
 For projects that support [PackageReference](https://docs.microsoft.com/en-us/nuget/consume-packages/package-references-in-project-files), copy this XML node into the project file to reference the package.
 ```xml
-<PackageReference Include="Rift" Version="0.0.3" />
+<PackageReference Include="Rift" Version="0.0.1.3" />
 ```
 
 ### Other methods
@@ -93,16 +93,16 @@ using Rift.RiftEngine.Core;
 
 Now, create an instance of the `Config` class. This will store your configuration data.
 
-### If you're using 0.0.1.1 or below
+### If you're using 0.0.1.2-alpha or below
 *Referencing your configuration*
 ```cs
 Config config = GameConfigManager.ReadGameConfiguration("config.json");
 ```
 
-### If you're using 0.0.1.2-alpha or above
+### If you're using 0.0.1.3 or above
 *Referencing your configuration*
 ```cs
-Config config = GameConfigManager.ReadGameConfiguration("config.json");
+Config config = Config.ReadGameConfiguration("config.json");
 ```
 
 **Note: if you put your `config.json` file in a different directory, you need to change the path string accordingly.**
